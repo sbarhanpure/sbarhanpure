@@ -15,7 +15,7 @@ At [Terrain AI Labs](https://www.terrainailabs.com), I write code alongside a [t
 
 ## How I lead leaders
 
-I coach managers on getting an idea funded and building a team to deliver it. They own the roadmap and the results. I bring managers and principal engineers together on decisions that affect several teams.
+I help managers make the case for a product, secure funding and build the team to deliver it. They own the roadmap and the results. I bring managers and principal engineers together on decisions that affect several teams.
 
 - **Walmart** · We built a platform so benefits teams can launch programs without rebuilding the same integrations.
 - **AWS** · My teams built software to carry negotiated terms through contract review, approval and billing.
@@ -24,9 +24,11 @@ I coach managers on getting an idea funded and building a team to deliver it. Th
 
 ## What I've built
 
-**[Traverse](https://sbarhanpure.com/projects/traverse)** is my desktop app for supervising coding agents across repositories. See what changed, which tests ran and what still needs your judgment. [Walk through a code review](https://www.terrainailabs.com/traverse).
+**[Traverse](https://sbarhanpure.com/projects/traverse)** is the software factory platform I'm building for teams that run AI coding agents on their own machines. It brings work across repositories into one view. You can trace a GitHub issue to the agent working on it, see what changed and find out what's blocking the merge.
 
-**[Niko](https://askniko.ai)** is an AI wellbeing coach. Ask it about a long ride after a lousy night's sleep. It uses your workouts, recovery and schedule to adjust the plan. We're also connecting wellbeing goals to benefits your employer offers. [See a sample plan](https://www.terrainailabs.com/products/ask-niko).
+We enforce [governance rules](https://sbarhanpure.com/projects/harness) in code. Each task limits which files an agent can edit. Failed checks block the merge. An independent reviewer signs off on the exact commit. If the code changes, that approval expires. An activity log records each step, and a person authorizes the release. [Follow a change from ticket to release](https://www.terrainailabs.com/traverse).
+
+**[Niko](https://askniko.ai)** is an AI wellbeing companion. Planning a long ride after a rough night's sleep? Niko uses your recent workouts, recovery and schedule to help you adjust your plan. We're also connecting your goals to benefits you already have at work. [See a sample plan](https://www.terrainailabs.com/products/ask-niko).
 
 **[Member360](https://member360.ai)** explains why an insurer denied a claim. It shows you the plan rule, who to call and what to ask. [Try a sample claim offline](https://github.com/sbarhanpure/member-360-agentic-experience-layer).
 
