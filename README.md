@@ -17,10 +17,10 @@ At [Terrain AI Labs](https://www.terrainailabs.com), I write code alongside a [t
 
 I help managers make the case for a product, secure funding and build the team to deliver it. They own the roadmap and the results. I bring managers and principal engineers together on decisions that affect several teams.
 
-- **Walmart** · We built a platform so benefits teams can launch programs without rebuilding the same integrations.
-- **AWS** · My teams built software to carry negotiated terms through contract review, approval and billing.
-- **MTM Health** · I helped turn custom reports into a commercial analytics product for Medicaid agencies and health plans.
-- **RBL Bank** · I built pricing and risk rules that teams could reuse across banking products.
+- **Walmart** (2024–Present) · We built a platform so benefits teams can launch programs without rebuilding the same integrations.
+- **AWS** (2021–2024) · My teams built software to carry negotiated terms through contract review, approval and billing.
+- **MTM Health** (2015–2021) · I helped turn custom reports into a commercial analytics product for Medicaid agencies and health plans.
+- **RBL Bank** (2010–2012) · I built pricing and risk rules that teams could reuse across banking products.
 
 ## What I've built
 
